@@ -1,0 +1,15 @@
+{
+  "name": "noddo-ocpp-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic offline fleet simulation for OCPP 1.6J charger profiles",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "simulate": "node src/cli.ts",
+    "test": "node --test"
+  }
+}
